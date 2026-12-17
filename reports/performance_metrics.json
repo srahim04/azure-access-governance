@@ -1,0 +1,23 @@
+{
+  "TotalRequests": 100,
+  "ManualTasksSeconds": {
+    "Review request details": 30,
+    "Validate application risk": 20,
+    "Check MFA and security training": 30,
+    "Verify required approvals": 30,
+    "Record decision": 20,
+    "Create audit record": 20
+  },
+  "AutomatedHumanTasksSeconds": {
+    "Review automated outcome": 20,
+    "Confirm decision or escalation": 20
+  },
+  "ManualSecondsPerRequest": 150,
+  "AutomatedSecondsPerRequest": 40.0208,
+  "AverageMachineProcessingMs": 20.78,
+  "EstimatedReductionPercent": 73.32,
+  "EstimatedManualTotalMinutes": 250.0,
+  "EstimatedAutomatedTotalMinutes": 66.7,
+  "EstimatedHoursSaved": 3.05,
+  "Methodology": "Scenario-based administrative effort estimate using assumed manual and human review durations and measured machine execution time. Human approval waiting time is excluded."
+}

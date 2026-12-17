@@ -1,0 +1,101 @@
+RequestID,EmployeeID,Department,EmploymentType,Application,RiskLevel,Justification,ManagerApproved,SecurityApproved,MFAEnabled,TrainingCompleted,RequestedAt,Status
+REQ-0001,EMP-1001,Information Technology,Contractor,SharePoint,Low,Department transfer,True,True,True,True,2026-11-30T17:37:23.002275+00:00,Submitted
+REQ-0002,EMP-1002,Information Technology,Full-Time,Azure Admin Portal,High,New employee onboarding,True,True,True,True,2026-11-26T21:37:23.002315+00:00,Submitted
+REQ-0003,EMP-1003,Operations,Full-Time,HR Management System,High,Business reporting,True,False,True,True,2026-11-25T06:37:23.002331+00:00,Submitted
+REQ-0004,EMP-1004,Human Resources,Full-Time,ServiceNow,Medium,Project assignment,False,True,True,True,2026-11-20T08:37:23.002344+00:00,Submitted
+REQ-0005,EMP-1005,Information Technology,Contractor,Salesforce,Medium,Business reporting,True,False,True,True,2026-11-20T23:37:23.002352+00:00,Submitted
+REQ-0006,EMP-1006,Marketing,Full-Time,ServiceNow,Medium,New employee onboarding,True,True,True,True,2026-12-10T16:37:23.002359+00:00,Submitted
+REQ-0007,EMP-1007,Human Resources,Part-Time,Azure Admin Portal,High,Department transfer,True,True,True,True,2026-11-25T23:37:23.002371+00:00,Submitted
+REQ-0008,EMP-1008,Marketing,Contractor,SharePoint,Low,Project assignment,True,True,True,True,2026-11-17T23:37:23.002377+00:00,Submitted
+REQ-0009,EMP-1009,Finance,Contractor,HR Management System,High,Department transfer,False,False,True,True,2026-12-07T07:37:23.002386+00:00,Submitted
+REQ-0010,EMP-1010,Information Technology,Full-Time,Salesforce,Medium,Daily operational responsibilities,False,True,True,True,2026-11-17T23:37:23.002392+00:00,Submitted
+REQ-0011,EMP-1011,Finance,Part-Time,Finance Database,High,Project assignment,True,True,True,True,2026-11-19T01:37:23.002397+00:00,Submitted
+REQ-0012,EMP-1012,Human Resources,Full-Time,Azure Admin Portal,High,Project assignment,True,True,True,True,2026-11-27T14:37:23.002403+00:00,Submitted
+REQ-0013,EMP-1013,Marketing,Full-Time,Azure Admin Portal,High,Business reporting,True,False,True,False,2026-11-20T19:37:23.002409+00:00,Submitted
+REQ-0014,EMP-1014,Customer Support,Contractor,SharePoint,Low,Department transfer,False,True,True,True,2026-12-16T20:37:23.002416+00:00,Submitted
+REQ-0015,EMP-1015,Marketing,Full-Time,Salesforce,Medium,Daily operational responsibilities,False,False,True,True,2026-11-28T13:37:23.002422+00:00,Submitted
+REQ-0016,EMP-1016,Human Resources,Full-Time,Microsoft Outlook,Low,Daily operational responsibilities,False,False,False,True,2026-12-02T19:37:23.002427+00:00,Submitted
+REQ-0017,EMP-1017,Human Resources,Part-Time,SharePoint,Low,Project assignment,True,False,False,True,2026-12-02T17:37:23.002436+00:00,Submitted
+REQ-0018,EMP-1018,Finance,Full-Time,HR Management System,High,Business reporting,False,True,True,True,2026-11-17T13:37:23.002442+00:00,Submitted
+REQ-0019,EMP-1019,Customer Support,Contractor,HR Management System,High,Project assignment,True,True,True,True,2026-11-19T03:37:23.002447+00:00,Submitted
+REQ-0020,EMP-1020,Information Technology,Full-Time,Finance Database,High,Project assignment,True,True,True,True,2026-12-17T17:37:23.002453+00:00,Submitted
+REQ-0021,EMP-1021,Finance,Full-Time,Microsoft Teams,Low,New employee onboarding,False,True,True,True,2026-12-11T02:37:23.002458+00:00,Submitted
+REQ-0022,EMP-1022,Customer Support,Contractor,Microsoft Outlook,Low,Daily operational responsibilities,True,False,True,True,2026-12-13T22:37:23.002466+00:00,Submitted
+REQ-0023,EMP-1023,Human Resources,Part-Time,Azure Admin Portal,High,Business reporting,True,False,True,False,2026-12-14T18:37:23.002472+00:00,Submitted
+REQ-0024,EMP-1024,Customer Support,Part-Time,Azure Admin Portal,High,New employee onboarding,True,True,True,True,2026-12-09T05:37:23.002477+00:00,Submitted
+REQ-0025,EMP-1025,Information Technology,Part-Time,Power BI,Medium,Daily operational responsibilities,True,False,True,True,2026-12-15T12:37:23.002483+00:00,Submitted
+REQ-0026,EMP-1026,Operations,Part-Time,Microsoft Outlook,Low,Business reporting,True,True,True,True,2026-12-05T11:37:23.002488+00:00,Submitted
+REQ-0027,EMP-1027,Human Resources,Part-Time,Finance Database,High,Daily operational responsibilities,True,True,True,True,2026-12-16T01:37:23.002497+00:00,Submitted
+REQ-0028,EMP-1028,Information Technology,Contractor,HR Management System,High,Department transfer,True,True,True,True,2026-12-12T18:37:23.002503+00:00,Submitted
+REQ-0029,EMP-1029,Information Technology,Full-Time,HR Management System,High,New employee onboarding,True,False,True,True,2026-11-19T01:37:23.002508+00:00,Submitted
+REQ-0030,EMP-1030,Marketing,Contractor,Power BI,Medium,New employee onboarding,True,True,True,True,2026-11-18T11:37:23.002514+00:00,Submitted
+REQ-0031,EMP-1031,Customer Support,Contractor,Power BI,Medium,Department transfer,True,True,True,True,2026-12-07T17:37:23.002519+00:00,Submitted
+REQ-0032,EMP-1032,Operations,Contractor,Microsoft Teams,Low,Daily operational responsibilities,False,True,True,True,2026-11-18T08:37:23.002524+00:00,Submitted
+REQ-0033,EMP-1033,Finance,Part-Time,SharePoint,Low,Department transfer,True,False,True,True,2026-11-21T23:37:23.002530+00:00,Submitted
+REQ-0034,EMP-1034,Information Technology,Contractor,HR Management System,High,Daily operational responsibilities,True,False,False,True,2026-12-14T16:37:23.002538+00:00,Submitted
+REQ-0035,EMP-1035,Finance,Part-Time,HR Management System,High,Department transfer,True,False,True,True,2026-12-09T03:37:23.002544+00:00,Submitted
+REQ-0036,EMP-1036,Human Resources,Full-Time,Finance Database,High,New employee onboarding,True,False,True,True,2026-12-12T23:37:23.002549+00:00,Submitted
+REQ-0037,EMP-1037,Finance,Contractor,Salesforce,Medium,Business reporting,True,True,True,True,2026-11-18T21:37:23.002557+00:00,Submitted
+REQ-0038,EMP-1038,Marketing,Full-Time,Microsoft Outlook,Low,Department transfer,True,True,True,True,2026-11-19T18:37:23.002564+00:00,Submitted
+REQ-0039,EMP-1039,Finance,Contractor,ServiceNow,Medium,Project assignment,True,True,True,True,2026-11-27T20:37:23.002570+00:00,Submitted
+REQ-0040,EMP-1040,Finance,Full-Time,Microsoft Outlook,Low,Project assignment,False,True,True,True,2026-11-18T06:37:23.002576+00:00,Submitted
+REQ-0041,EMP-1041,Human Resources,Full-Time,Power BI,Medium,New employee onboarding,True,True,True,True,2026-11-18T05:37:23.002582+00:00,Submitted
+REQ-0042,EMP-1042,Human Resources,Full-Time,ServiceNow,Medium,Project assignment,True,True,True,True,2026-11-17T11:37:23.002588+00:00,Submitted
+REQ-0043,EMP-1043,Customer Support,Contractor,ServiceNow,Medium,Business reporting,True,False,True,True,2026-11-19T11:37:23.002594+00:00,Submitted
+REQ-0044,EMP-1044,Marketing,Part-Time,Microsoft Outlook,Low,New employee onboarding,True,True,True,True,2026-11-28T03:37:23.002599+00:00,Submitted
+REQ-0045,EMP-1045,Operations,Contractor,SharePoint,Low,Project assignment,True,False,True,False,2026-11-29T22:37:23.002607+00:00,Submitted
+REQ-0046,EMP-1046,Human Resources,Part-Time,Power BI,Medium,New employee onboarding,False,False,True,True,2026-12-13T20:37:23.002613+00:00,Submitted
+REQ-0047,EMP-1047,Marketing,Part-Time,Salesforce,Medium,Business reporting,True,False,True,True,2026-11-26T07:37:23.002628+00:00,Submitted
+REQ-0048,EMP-1048,Marketing,Contractor,Microsoft Outlook,Low,Department transfer,True,False,True,True,2026-11-22T01:37:23.002634+00:00,Submitted
+REQ-0049,EMP-1049,Operations,Part-Time,ServiceNow,Medium,Business reporting,True,True,True,False,2026-11-24T14:37:23.002639+00:00,Submitted
+REQ-0050,EMP-1050,Human Resources,Contractor,SharePoint,Low,Daily operational responsibilities,True,False,True,True,2026-12-10T13:37:23.002645+00:00,Submitted
+REQ-0051,EMP-1051,Information Technology,Full-Time,Microsoft Outlook,Low,Project assignment,False,False,True,True,2026-11-18T23:37:23.002650+00:00,Submitted
+REQ-0052,EMP-1052,Customer Support,Contractor,Power BI,Medium,Business reporting,True,True,True,True,2026-11-23T16:37:23.002656+00:00,Submitted
+REQ-0053,EMP-1053,Finance,Full-Time,Azure Admin Portal,High,Daily operational responsibilities,True,True,False,True,2026-12-13T05:37:23.002662+00:00,Submitted
+REQ-0054,EMP-1054,Marketing,Contractor,HR Management System,High,Department transfer,False,False,True,True,2026-12-01T06:37:23.002668+00:00,Submitted
+REQ-0055,EMP-1055,Operations,Full-Time,HR Management System,High,Business reporting,True,False,True,True,2026-11-23T03:37:23.002674+00:00,Submitted
+REQ-0056,EMP-1056,Customer Support,Full-Time,Finance Database,High,Department transfer,True,False,True,True,2026-11-19T02:37:23.002679+00:00,Submitted
+REQ-0057,EMP-1057,Finance,Full-Time,SharePoint,Low,Project assignment,True,True,True,True,2026-12-07T02:37:23.002687+00:00,Submitted
+REQ-0058,EMP-1058,Operations,Full-Time,Finance Database,High,Project assignment,False,True,True,False,2026-12-17T01:37:23.002692+00:00,Submitted
+REQ-0059,EMP-1059,Operations,Full-Time,Azure Admin Portal,High,Department transfer,True,True,False,True,2026-11-29T20:37:23.002698+00:00,Submitted
+REQ-0060,EMP-1060,Marketing,Full-Time,HR Management System,High,Business reporting,True,True,True,True,2026-11-26T07:37:23.002706+00:00,Submitted
+REQ-0061,EMP-1061,Operations,Full-Time,Microsoft Outlook,Low,Daily operational responsibilities,True,False,True,True,2026-12-14T23:37:23.002712+00:00,Submitted
+REQ-0062,EMP-1062,Finance,Part-Time,Azure Admin Portal,High,Project assignment,True,True,True,True,2026-11-23T07:37:23.002718+00:00,Submitted
+REQ-0063,EMP-1063,Operations,Part-Time,Salesforce,Medium,New employee onboarding,True,False,True,False,2026-12-09T23:37:23.002724+00:00,Submitted
+REQ-0064,EMP-1064,Customer Support,Full-Time,SharePoint,Low,New employee onboarding,False,True,True,True,2026-12-13T04:37:23.002729+00:00,Submitted
+REQ-0065,EMP-1065,Marketing,Full-Time,SharePoint,Low,Business reporting,True,False,True,True,2026-11-23T21:37:23.002735+00:00,Submitted
+REQ-0066,EMP-1066,Finance,Part-Time,SharePoint,Low,New employee onboarding,True,False,True,False,2026-12-05T07:37:23.002741+00:00,Submitted
+REQ-0067,EMP-1067,Information Technology,Contractor,Power BI,Medium,Project assignment,True,False,False,True,2026-12-14T01:37:23.002749+00:00,Submitted
+REQ-0068,EMP-1068,Human Resources,Contractor,Microsoft Teams,Low,Business reporting,True,True,True,True,2026-12-04T04:37:23.002755+00:00,Submitted
+REQ-0069,EMP-1069,Operations,Part-Time,SharePoint,Low,Business reporting,True,True,True,False,2026-12-09T00:37:23.002761+00:00,Submitted
+REQ-0070,EMP-1070,Operations,Part-Time,HR Management System,High,Business reporting,False,True,True,True,2026-11-18T17:37:23.002766+00:00,Submitted
+REQ-0071,EMP-1071,Operations,Full-Time,Salesforce,Medium,Business reporting,True,False,True,True,2026-12-07T14:37:23.002772+00:00,Submitted
+REQ-0072,EMP-1072,Finance,Part-Time,Finance Database,High,Department transfer,True,False,True,True,2026-12-17T03:37:23.002777+00:00,Submitted
+REQ-0073,EMP-1073,Information Technology,Full-Time,Power BI,Medium,Business reporting,True,False,True,True,2026-12-02T05:37:23.002785+00:00,Submitted
+REQ-0074,EMP-1074,Information Technology,Part-Time,Microsoft Teams,Low,Project assignment,True,True,True,True,2026-11-30T03:37:23.002791+00:00,Submitted
+REQ-0075,EMP-1075,Operations,Contractor,ServiceNow,Medium,Daily operational responsibilities,True,False,True,True,2026-12-13T20:37:23.002796+00:00,Submitted
+REQ-0076,EMP-1076,Human Resources,Full-Time,Power BI,Medium,Daily operational responsibilities,False,False,True,True,2026-12-08T20:37:23.002802+00:00,Submitted
+REQ-0077,EMP-1077,Marketing,Part-Time,HR Management System,High,New employee onboarding,False,True,True,True,2026-11-25T02:37:23.002812+00:00,Submitted
+REQ-0078,EMP-1078,Human Resources,Full-Time,Microsoft Outlook,Low,New employee onboarding,True,False,True,True,2026-12-02T16:37:23.002818+00:00,Submitted
+REQ-0079,EMP-1079,Marketing,Part-Time,Microsoft Teams,Low,Business reporting,True,True,False,True,2026-11-20T04:37:23.002824+00:00,Submitted
+REQ-0080,EMP-1080,Information Technology,Part-Time,SharePoint,Low,Business reporting,True,False,True,True,2026-11-29T10:37:23.002830+00:00,Submitted
+REQ-0081,EMP-1081,Finance,Full-Time,SharePoint,Low,Daily operational responsibilities,False,False,True,True,2026-12-01T07:37:23.002835+00:00,Submitted
+REQ-0082,EMP-1082,Operations,Part-Time,Finance Database,High,Daily operational responsibilities,False,True,True,True,2026-11-24T16:37:23.002841+00:00,Submitted
+REQ-0083,EMP-1083,Customer Support,Full-Time,Power BI,Medium,Department transfer,True,True,True,True,2026-12-17T06:37:23.002846+00:00,Submitted
+REQ-0084,EMP-1084,Customer Support,Contractor,Finance Database,High,Business reporting,True,True,True,True,2026-12-03T17:37:23.002852+00:00,Submitted
+REQ-0085,EMP-1085,Human Resources,Contractor,Power BI,Medium,Daily operational responsibilities,True,False,True,True,2026-11-27T15:37:23.002857+00:00,Submitted
+REQ-0086,EMP-1086,Finance,Full-Time,Salesforce,Medium,New employee onboarding,True,True,True,True,2026-12-08T05:37:23.002863+00:00,Submitted
+REQ-0087,EMP-1087,Operations,Contractor,SharePoint,Low,Department transfer,True,False,True,True,2026-12-15T00:37:23.002873+00:00,Submitted
+REQ-0088,EMP-1088,Operations,Contractor,Microsoft Teams,Low,Department transfer,True,True,True,True,2026-11-20T01:37:23.002879+00:00,Submitted
+REQ-0089,EMP-1089,Customer Support,Part-Time,Microsoft Teams,Low,Daily operational responsibilities,True,False,True,True,2026-11-18T11:37:23.002885+00:00,Submitted
+REQ-0090,EMP-1090,Marketing,Part-Time,Microsoft Outlook,Low,Business reporting,False,True,True,True,2026-12-14T14:37:23.002890+00:00,Submitted
+REQ-0091,EMP-1091,Operations,Contractor,ServiceNow,Medium,Business reporting,True,False,True,True,2026-12-03T17:37:23.002896+00:00,Submitted
+REQ-0092,EMP-1092,Human Resources,Part-Time,ServiceNow,Medium,New employee onboarding,False,True,True,False,2026-11-26T02:37:23.002901+00:00,Submitted
+REQ-0093,EMP-1093,Operations,Full-Time,Finance Database,High,Project assignment,True,False,True,True,2026-12-16T13:37:23.002907+00:00,Submitted
+REQ-0094,EMP-1094,Marketing,Full-Time,Salesforce,Medium,Department transfer,True,False,True,False,2026-11-28T12:37:23.002912+00:00,Submitted
+REQ-0095,EMP-1095,Human Resources,Contractor,Microsoft Outlook,Low,New employee onboarding,True,True,False,False,2026-12-03T16:37:23.002918+00:00,Submitted
+REQ-0096,EMP-1096,Operations,Contractor,Microsoft Outlook,Low,Department transfer,True,True,True,False,2026-12-10T05:37:23.002926+00:00,Submitted
+REQ-0097,EMP-1097,Finance,Part-Time,HR Management System,High,Project assignment,False,True,False,True,2026-12-09T06:37:23.002934+00:00,Submitted
+REQ-0098,EMP-1098,Marketing,Part-Time,ServiceNow,Medium,New employee onboarding,True,True,True,False,2026-12-02T15:37:23.002940+00:00,Submitted
+REQ-0099,EMP-1099,Marketing,Part-Time,Finance Database,High,Department transfer,True,False,True,False,2026-11-20T13:37:23.002946+00:00,Submitted
+REQ-0100,EMP-1100,Marketing,Part-Time,Power BI,Medium,Project assignment,False,True,True,True,2026-11-18T07:37:23.002951+00:00,Submitted

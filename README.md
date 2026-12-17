@@ -1,17 +1,10 @@
-
 # Azure Access Automation & Governance Analytics
 
 ## Project Overview
 
-An automated application access request and governance
-analytics solution built using Python, Azure Storage SDK,
-Azurite, and Microsoft Excel.
+An automated application access request and governance analytics solution built using Python, Azure Storage SDK, Azurite, and Microsoft Excel.
 
-The project simulates an enterprise identity and access
-management environment by evaluating employee access
-requests, enforcing security policies, routing approval
-decisions, maintaining audit records, and reporting
-operational performance.
+This project simulates an enterprise identity and access management environment by evaluating employee access requests, enforcing security policies, routing approval decisions, maintaining audit records, and reporting operational performance.
 
 ## Key Results
 
@@ -75,8 +68,7 @@ flowchart TD
 | Medium | Security requirements and manager approval |
 | High | Security requirements, manager approval, and security approval |
 
-Requests missing required approvals are marked as pending
-and assigned to the appropriate review team.
+Requests missing required approvals are marked as pending and assigned to the appropriate review team.
 
 Requests failing mandatory security checks are denied.
 
@@ -98,18 +90,13 @@ Azurite provides a local Azure Storage emulation environment.
 
 ### Azure Table Storage
 
-The AccessRequests table stores evaluated requests,
-approval decisions, assigned review teams, policy versions,
-and audit record references.
+The AccessRequests table stores evaluated requests, approval decisions, assigned review teams, policy versions, and audit record references.
 
 ### Azure Blob Storage
 
-The audit-logs container stores individual JSON audit events
-documenting security checks, approval decisions, timestamps,
-and decision reasons.
+The audit-logs container stores individual JSON audit events documenting security checks, approval decisions, timestamps, and decision reasons.
 
-All 100 stored requests and their linked audit records
-were successfully verified.
+All 100 stored requests and their linked audit records were successfully verified.
 
 ## Governance Analytics Dashboard
 
@@ -128,19 +115,15 @@ The dashboard includes five KPIs:
 - Pending requests
 - High-risk requests
 
-Additional features include a department selection dropdown,
-formula-driven charts, sortable request records,
-conditional formatting, and performance analytics.
+Additional features include a department selection dropdown, formula-driven charts, sortable request records, conditional formatting, and performance analytics.
 
 [Download the Excel Governance Dashboard](reports/governance_dashboard.xlsx)
 
-The workbook has been generated successfully.
-Interactive functionality is pending verification in Excel.
+The workbook has been generated successfully. Interactive functionality is pending verification in Excel.
 
 ## Performance Evaluation
 
-The automation processed 100 requests in 2.13 seconds,
-with an average machine processing time of 20.78 milliseconds.
+The automation processed 100 requests in 2.13 seconds, with an average machine processing time of 20.78 milliseconds.
 
 A scenario-based administrative effort model estimates:
 
@@ -151,13 +134,9 @@ A scenario-based administrative effort model estimates:
 
 Estimated administrative effort reduction: 73.32%.
 
-Estimated administrative time saved per 100 requests:
-3.05 hours.
+Estimated administrative time saved per 100 requests: 3.05 hours.
 
-Manual and remaining human review durations are documented
-simulation assumptions rather than observed employee timings.
-Machine execution time was measured during processing.
-Human approval waiting time is excluded.
+Manual and remaining human review durations are documented simulation assumptions rather than observed employee timings. Machine execution time was measured during processing. Human approval waiting time is excluded.
 
 ## Automated Testing
 
@@ -249,26 +228,19 @@ python src/analytics.py
 
 ## Project Scope and Limitations
 
-This project uses fictional employee data and Azure Storage
-emulation through Azurite.
+This project uses fictional employee data and Azure Storage emulation through Azurite.
 
-It does not provision real application access, connect to
-production identity systems, or deploy resources to a live
-Azure subscription.
+It does not provision real application access, connect to production identity systems, or deploy resources to a live Azure subscription.
 
-Approval and escalation decisions are simulated.
-Audit records demonstrate traceability but are not
-production-grade immutable security logs.
+Approval and escalation decisions are simulated. Audit records demonstrate traceability but are not production-grade immutable security logs.
 
-Performance improvement estimates are scenario-based
-and should not be interpreted as measured enterprise
-productivity improvements.
+Performance improvement estimates are scenario-based and should not be interpreted as measured enterprise productivity improvements.
 
 ## Author
 
 Sadia Rahim
 
-Rutgers University – New Brunswick
+Rutgers University - New Brunswick
 
 Information Technology & Informatics and Data Science
 
